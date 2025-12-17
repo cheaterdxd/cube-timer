@@ -1,0 +1,5 @@
+{
+  "name": "Cube Timer",
+  "description": "A retro-styled Pomodoro timer with immersive 3D cube visuals and RPG-style gamification progression.",
+  "requestFramePermissions": []
+}
